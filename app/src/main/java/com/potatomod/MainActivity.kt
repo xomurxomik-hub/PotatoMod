@@ -16,7 +16,7 @@ import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
 
-    private val gamePackage = "com.oxide.survivalisland"
+    private val gamePackage = "com.catsbit.oxidesurvivalisland"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
